@@ -1,0 +1,120 @@
+// -------------------- VARIABLES --------------------
+$row-gap: 20px
+$primary-bg: #7497bd
+$btn-success-bg: #13538a
+$btn-success-hover: #0d3e5a
+$btn-primary-bg: #007bff
+$btn-primary-hover: darken($btn-primary-bg, 10%)
+$card-body-bg: #f8f9fa
+
+$card-radius: 12px
+$shadow: 0 4px 8px rgba(0, 0, 0, 0.08)
+
+// -------------------- LAYOUT --------------------
+.row
+  display: flex
+  flex-wrap: wrap
+  gap: $row-gap
+
+.col-12, .col-8, .col-4
+  display: flex
+  flex-direction: column
+
+// -------------------- CARD --------------------
+.card
+  display: flex
+  flex-direction: column
+  margin-bottom: 0
+  border: none
+  border-radius: $card-radius
+  box-shadow: $shadow
+  background: #fff
+  overflow: hidden
+
+  &.header
+    padding: 10px 15px
+    font-weight: 600
+    color: #fff
+    background-color: $primary-bg
+    display: flex
+    justify-content: space-between
+    align-items: center
+
+    .row
+      display: flex
+      justify-content: space-between
+      align-items: center
+      width: 100%
+
+      .col-6
+        display: flex
+        align-items: center
+
+        button
+          margin-left: auto
+
+  .card-body
+    padding: 15px
+    background-color: $card-body-bg
+    min-height: 100px
+
+  .card-title
+    font-size: 1.1rem
+    font-weight: 600
+    margin-bottom: 6px
+
+  .card-text
+    font-size: 0.9rem
+    color: #666
+
+.card-img-top
+  border-radius: $card-radius $card-radius 0 0
+  height: 150px
+  object-fit: cover
+
+// -------------------- BUTTONS --------------------
+button.btn
+  border-radius: 6px
+  padding: 5px 10px
+  cursor: pointer
+  transition: 0.2s ease
+
+  &.btn-success
+    background-color: $btn-success-bg
+    color: #fff
+    border: none
+
+    &:hover
+      background-color: $btn-success-hover
+
+  &.btn-primary
+    background-color: $btn-primary-bg
+    color: #fff
+    font-weight: 700
+    border: none
+
+    &:hover
+      background-color: $btn-primary-hover
+
+  &.btn-sm
+    font-size: 0.8rem
+    padding: 3px 8px
+
+// -------------------- FORMS --------------------
+input.form-control
+  border-radius: 8px
+  border: 1px solid #ddd
+  padding: 8px 10px
+  font-size: 0.9rem
+  margin-bottom: 12px
+
+  &:focus
+    border-color: $primary-bg
+    box-shadow: 0 0 0 0.15rem rgba($primary-bg, 0.25)
+
+label
+  font-size: 0.85rem
+  font-weight: 600
+  margin-bottom: 4px
+  display: block
+  color: #333
