@@ -15,6 +15,7 @@ import { CategoryproductsComponent } from './website/categoryproducts/categorypr
 import { CustomercartComponent } from './website/customercart/customercart.component';
 import { CustomerOrderComponent } from './website/customer-order/customer-order.component';
 import { CommonModule } from '@angular/common';
+import { provideHttpClient, withFetch } from '@angular/common/http';
 
 @NgModule({
   declarations: [
@@ -30,16 +31,17 @@ import { CommonModule } from '@angular/common';
     CategoryproductsComponent,
     CustomercartComponent,
     CustomerOrderComponent,
-    
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     FormsModule,
-    CommonModule
+    CommonModule,
+        // ✅ FIXED
   ],
   providers: [
-    provideClientHydration()
+    provideClientHydration(),
+    provideHttpClient(withFetch())
   ],
   bootstrap: [AppComponent]
 })

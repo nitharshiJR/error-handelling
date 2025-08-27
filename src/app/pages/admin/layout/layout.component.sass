@@ -1,0 +1,60 @@
+// Variables
+$nav-bg: #000
+$nav-text: #fff
+$nav-hover: #444
+$body-bg: #fff
+$input-border: #000
+$btn-bg: #000
+$btn-text: #fff
+$btn-hover: #444
+
+body
+  font-family: Arial, sans-serif
+  background-color: $body-bg
+  margin: 0
+  padding: 0
+  color: $nav-text
+
+.navbar
+  background-color: $nav-bg
+  padding: 10px 20px
+  .navbar-brand
+    color: $nav-text
+    font-weight: bold
+    text-decoration: none
+    &:hover
+      color: $nav-hover
+
+  .navbar-nav
+    display: flex
+    align-items: center
+    gap: 15px
+
+    .nav-link
+      color: $nav-text
+      text-decoration: none
+      padding: 5px 10px
+      border-radius: 4px
+      &:hover
+        background-color: $nav-hover
+
+  form
+    display: flex
+    gap: 5px
+    input
+      border: 1px solid $input-border
+      border-radius: 4px 0 0 4px
+      padding: 5px 10px
+      outline: none
+    button
+      background-color: $btn-bg
+      color: $btn-text
+      border: none
+      border-radius: 0 4px 4px 0
+      padding: 6px 12px
+      cursor: pointer
+      &:hover
+        background-color: $btn-hover
+
+.container-fluid
+  padding: 20px
